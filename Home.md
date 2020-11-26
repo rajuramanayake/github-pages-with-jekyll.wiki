@@ -1,3 +1,6 @@
-Welcome to the github-pages-with-jekyll wiki!
-Home - Raju -  rajuramanayake@gmail.com
+### Welcome to the github-pages-with-jekyll wiki!
+***
+# Home -  -  rajuramanayake@gmail.com
+
+
 
